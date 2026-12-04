@@ -117,7 +117,7 @@ export const contentEn = {
         "quotes": [
             {
                 "text": "Come celebrate our Didi’s special day with us.",
-                "by": "Jaini & Aarvi"
+                "by": "Jenny & Aarvi"
             },
             {
                 "text": "{invitation} to my Maasi’s wedding!",
