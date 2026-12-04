@@ -174,6 +174,8 @@ export const contentEn = {
       { emoji: "🪩", time: "7:00 PM", title: "Sangeet", dressCode: { text: "Shiny, Glamorous & Bling ✨", image: { src: "/dress-code/glam.svg", alt: "Gold evening jacket and shimmering gown outfit inspiration" }, style: "sparkle", swatches: [{ name: "Gold", color: "#d9b44a" }, { name: "Silver", color: "#cfd3d8" }, { name: "Purple", color: "#8654a3" }, { name: "Wine", color: "#7a1f2b" }], styleNote: "" } },
     ] },
     { date: "2027-01-31", label: "Sunday, 31 January 2027", tab: "31 JAN · SUNDAY", items: [
+      {"emoji": "🙏", "time": "7:30 AM", "title": "Path Muhurat", "dressCode": {"text": "Royal Traditional", "image": {"src": "/dress-code/traditional.svg", "alt": "Royal traditional kurta and lehenga outfit inspiration"}, "swatches": [], "styleNote": ""}},
+      {"emoji": "🍽️", "time": "12:30 PM", "title": "Sajjan Kot", "subtitle": "A celebration of Affection", "dressCode": {"text": "Royal Traditional", "image": {"src": "/dress-code/traditional.svg", "alt": "Royal traditional kurta and lehenga outfit inspiration"}, "swatches": [], "styleNote": ""}},
       { emoji: "🥁", time: "6:00 PM", title: "Baraat Swagat", dressCode: { text: "Indian Traditional", image: { src: "/dress-code/traditional.svg", alt: "Traditional kurta and lehenga outfit inspiration" }, swatches: [{ name: "Red", color: "#c93238" }, { name: "Orange", color: "#ed8b2c" }, { name: "Bottle Green", color: "#175844" }, { name: "Yellow", color: "#f2cf47" }], styleNote: "" } },
       { emoji: "🌅", time: "7:00 PM", title: "Varmala", dressCode: { text: "Indian Traditional", image: { src: "/dress-code/traditional.svg", alt: "Traditional kurta and lehenga outfit inspiration" }, swatches: [{ name: "Burgundy", color: "#800020" }, { name: "Deep Pink", color: "#d52f80" }, { name: "Emerald", color: "#16845b" }, { name: "Gold", color: "#d9b44a" }], styleNote: "" } },
       { emoji: "❤️", time: "11:30 PM", title: "Pheras", dressCode: { text: "Suit or Indian Traditional", image: { src: "/dress-code/formal.svg", alt: "Suit and traditional kurta outfit inspiration" }, swatches: [{ name: "Ivory", color: "#fff8e7" }, { name: "Beige", color: "#dfcbb0" }, { name: "Sage", color: "#b2bea0" }, { name: "Powder Blue", color: "#b6d5e8" }], styleNote: "" } },
@@ -416,6 +418,8 @@ export const messagesEn = {
   "Starts in {days} days": "Starts in {days} days",
   "Let the celebrations unfold · All times IST": "Let the celebrations unfold · All times IST",
   "Two days to remember, forever": "Two days to remember, forever",
+  "folded hands": "folded hands",
+  "plate with cutlery": "plate with cutlery",
   "rainbow": "rainbow",
   "yellow heart": "yellow heart",
   "disco ball": "disco ball",

@@ -8,7 +8,7 @@ import { allEvents, getAllEvents, downloadCalendar, googleCalendarLink } from "@
 import "./EventsTimeline.css";
 import DressCode, { DressCodeGuide } from "./DressCode";
 
-const emojiLabels: Record<string, string> = { "🌈": "rainbow", "💛": "yellow heart", "🪩": "disco ball", "🥁": "drum", "🌅": "sunrise", "❤️": "red heart" };
+const emojiLabels: Record<string, string> = { "🌈": "rainbow", "💛": "yellow heart", "🪩": "disco ball", "🥁": "drum", "🌅": "sunrise", "❤️": "red heart", "🙏": "folded hands", "🍽️": "plate with cutlery" };
 type Entry = typeof allEvents[number];
 
 export function DayTabs({ day, select }: { day: number; select: (day: number) => void }) {
@@ -34,7 +34,7 @@ export function EventTicket({ entry, sound }: { entry: Entry; sound: () => void 
   const [petals, setPetals] = useState(false);
   const reduced = useReducedMotion();
   const event: WeddingEvent = entry.event;
-  const ceremony = entry.number === 6;
+  const ceremony = event.emoji === "❤️";
   useEffect(() => { if (!petals) return; const timeout = setTimeout(() => setPetals(false), 1800); return () => clearTimeout(timeout); }, [petals]);
   const flip = () => { setFlipped(!flipped); sound(); if (ceremony && !flipped && !reduced) setPetals(true); };
   const flipLabel = `${event.title}, ${event.time}. ${t(flipped ? "Hide details" : "Show details")}`;
@@ -42,11 +42,11 @@ export function EventTicket({ entry, sound }: { entry: Entry; sound: () => void 
     <div className="days-ticket days-ticket-with-dress">
       <div className="days-ticket-rotator">
         <div className="days-ticket-front" aria-hidden={flipped} inert={flipped}>
-          <button type="button" className="days-ticket-toggle days-ticket-front-main" aria-expanded={flipped} aria-controls={`ticket-details-${entry.number}`} aria-label={flipLabel} onClick={flip}><span className="days-ticket-number">{t("No.")} {String(entry.number).padStart(2, "0")}</span><time dateTime={new Date(entry.start).toISOString()}>{event.time}</time><span className="days-ticket-name">{event.title}<small>{t("Tap for details")}</small></span></button>
+          <button type="button" className="days-ticket-toggle days-ticket-front-main" aria-expanded={flipped} aria-controls={`ticket-details-${entry.number}`} aria-label={flipLabel} onClick={flip}><span className="days-ticket-number">{t("No.")} {String(entry.number).padStart(2, "0")}</span><time dateTime={new Date(entry.start).toISOString()}>{event.time}</time><span className="days-ticket-name">{event.title}{event.subtitle && <small>{event.subtitle}</small>}<small>{t("Tap for details")}</small></span></button>
           <span className="days-barcode" aria-hidden="true" />
         </div>
         <div className="days-ticket-back" id={`ticket-details-${entry.number}`} aria-hidden={!flipped} inert={!flipped}>
-          <button type="button" className="days-ticket-toggle days-ticket-back-main" aria-expanded={flipped} aria-controls={`ticket-details-${entry.number}`} aria-label={flipLabel} onClick={flip}><strong>{event.title}</strong><small>{t("Tap to return")}</small>{event.description && <span>{event.description}</span>}{event.venueNote && <span>{event.venueNote}</span>}</button>
+          <button type="button" className="days-ticket-toggle days-ticket-back-main" aria-expanded={flipped} aria-controls={`ticket-details-${entry.number}`} aria-label={flipLabel} onClick={flip}><strong>{event.title}</strong>{event.subtitle && <span>{event.subtitle}</span>}<small>{t("Tap to return")}</small>{event.description && <span>{event.description}</span>}{event.venueNote && <span>{event.venueNote}</span>}</button>
           <DressCode event={event} large />
         </div>
       </div>
@@ -61,7 +61,7 @@ export function TimelineNode({ entry, index, active, status, sound }: { entry: E
   const reduced = useReducedMotion();
   return <motion.li data-timeline-node className={`days-node ${active ? "is-nearest" : ""} ${status === "past" ? "is-past" : ""}`} initial={reduced ? { opacity: 0 } : { opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .25 }} transition={{ duration: reduced ? .15 : .45, delay: reduced ? 0 : index * .12 }}>
     <span className="days-node-dot"><motion.span role="img" aria-label={emojiLabels[entry.event.emoji] ? t(emojiLabels[entry.event.emoji] as "rainbow") : entry.event.title} initial={false} whileInView={reduced ? {} : { y: [0, -9, 0] }} viewport={{ once: true }} transition={{ duration: .55, delay: index * .12 }}>{entry.event.emoji}</motion.span></span>
-    <div className="days-node-card" style={{ "--tilt": `${[-1.5, 1, -0.75][index]}deg` } as CSSProperties}>{(status === "now" || status === "next") && <p className={`days-status ${status === "now" ? "is-live" : ""}`}>{t(status === "now" ? "HAPPENING NOW" : "UP NEXT")}</p>}<EventTicket entry={entry} sound={sound} /></div>
+    <div className="days-node-card" style={{ "--tilt": `${[-1.5, 1, -0.75][index % 3]}deg` } as CSSProperties}>{(status === "now" || status === "next") && <p className={`days-status ${status === "now" ? "is-live" : ""}`}>{t(status === "now" ? "HAPPENING NOW" : "UP NEXT")}</p>}<EventTicket entry={entry} sound={sound} /></div>
   </motion.li>;
 }
 

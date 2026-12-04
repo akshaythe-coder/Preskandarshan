@@ -179,6 +179,8 @@ export const contentHi: Content = {
       { emoji: "🪩", time: "7:00 PM", title: "संगीत", dressCode: { text: "चमकदार, ग्लैमरस और झिलमिल ✨", image: { src: "/dress-code/glam.svg", alt: "सुनहरी जैकेट और झिलमिलाते गाउन का सुझाव" }, style: "sparkle", swatches: [{ name: "सुनहरा", color: "#d9b44a" }, { name: "चाँदी", color: "#cfd3d8" }, { name: "बैंगनी", color: "#8654a3" }, { name: "वाइन", color: "#7a1f2b" }], styleNote: "" } },
     ] },
     { date: "2027-01-31", label: "Sunday, 31 January 2027", tab: "31 JAN · SUNDAY", items: [
+      {"emoji": "🙏", "time": "7:30 AM", "title": "पाठ मुहूर्त", "dressCode": {"text": "शाही पारंपरिक", "image": {"src": "/dress-code/traditional.svg", "alt": "शाही पारंपरिक कुर्ते और लहंगे का सुझाव"}, "swatches": [], "styleNote": ""}},
+      {"emoji": "🍽️", "time": "12:30 PM", "title": "सज्जन कोट", "subtitle": "स्नेह का उत्सव", "dressCode": {"text": "शाही पारंपरिक", "image": {"src": "/dress-code/traditional.svg", "alt": "शाही पारंपरिक कुर्ते और लहंगे का सुझाव"}, "swatches": [], "styleNote": ""}},
       { emoji: "🥁", time: "6:00 PM", title: "बारात स्वागत", dressCode: { text: "भारतीय पारंपरिक", image: { src: "/dress-code/traditional.svg", alt: "पारंपरिक कुर्ते और लहंगे का सुझाव" }, swatches: [{ name: "लाल", color: "#c93238" }, { name: "नारंगी", color: "#ed8b2c" }, { name: "गहरा हरा", color: "#175844" }, { name: "पीला", color: "#f2cf47" }], styleNote: "" } },
       { emoji: "🌅", time: "7:00 PM", title: "वरमाला", dressCode: { text: "भारतीय पारंपरिक", image: { src: "/dress-code/traditional.svg", alt: "पारंपरिक कुर्ते और लहंगे का सुझाव" }, swatches: [{ name: "बरगंडी", color: "#800020" }, { name: "गहरा गुलाबी", color: "#d52f80" }, { name: "पन्ना हरा", color: "#16845b" }, { name: "सुनहरा", color: "#d9b44a" }], styleNote: "" } },
       { emoji: "❤️", time: "11:30 PM", title: "फेरे", dressCode: { text: "सूट या भारतीय पारंपरिक", image: { src: "/dress-code/formal.svg", alt: "सूट और पारंपरिक कुर्ते का सुझाव" }, swatches: [{ name: "हाथीदाँत सफ़ेद", color: "#fff8e7" }, { name: "बेज", color: "#dfcbb0" }, { name: "सेज हरा", color: "#b2bea0" }, { name: "हल्का नीला", color: "#b6d5e8" }], styleNote: "" } },
@@ -421,6 +423,8 @@ export const messagesHi: Messages = {
   "Starts in {days} days": "{days} दिन बाद शुरुआत",
   "Let the celebrations unfold · All times IST": "ख़ुशियों का सिलसिला शुरू · सभी समय भारतीय समयानुसार",
   "Two days to remember, forever": "दो दिन, हमेशा याद रखने के लिए",
+  "folded hands": "जुड़े हुए हाथ",
+  "plate with cutlery": "भोजन की थाली",
   "rainbow": "इंद्रधनुष",
   "yellow heart": "पीला दिल",
   "disco ball": "डिस्को बॉल",

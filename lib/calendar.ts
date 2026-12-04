@@ -8,9 +8,12 @@ export function eventStart(date: string, time: string): Date {
   const hour = Number(match[1]) % 12 + (match[3] === "PM" ? 12 : 0);
   return new Date(`${date}T${String(hour).padStart(2, "0")}:${match[2]}:00+05:30`);
 }
-export const getAllEvents = (language: Language = "en") => getContent(language).events.flatMap((day, dayIndex) => day.items.map((event, index) => ({
-  event: event as WeddingEvent, date: day.date, number: dayIndex * 3 + index + 1, start: eventStart(day.date, event.time).getTime(),
-})));
+export function getAllEvents(language: Language = "en") {
+  let number = 0;
+  return getContent(language).events.flatMap(day => day.items.map(event => ({
+    event: event as WeddingEvent, date: day.date, number: ++number, start: eventStart(day.date, event.time).getTime(),
+  })));
+}
 export const allEvents = getAllEvents();
 // End times are not supplied: calendar entries default to one hour, capped by the next event.
 export function eventEnd(date: string, event: WeddingEvent): Date {
@@ -33,7 +36,7 @@ export function generateICS(entries = allEvents, now = new Date(), language: Lan
   const copy = getContent(language);
   const location = `${copy.venue.name}, ${copy.venue.city}`;
   const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Preksha and Darshan//The Days//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-TIMEZONE:Asia/Kolkata"];
-  for (const item of entries) lines.push("BEGIN:VEVENT", `UID:preksha-darshan-${item.date}-${item.number}@wedding.local`, `DTSTAMP:${stamp(now)}`, `DTSTART:${stamp(new Date(item.start))}`, `DTEND:${stamp(eventEnd(item.date, item.event))}`, `SUMMARY:${escapeText(translate(language, "{event} — Preksha & Darshan", { event: item.event.title }))}`, `LOCATION:${escapeText(location)}`, `DESCRIPTION:${escapeText([item.event.description, item.event.dressCode && translate(language, "Dress code: {text}", { text: item.event.dressCode.text }), item.event.venueNote].filter(Boolean).join("\n") || translate(language, "More details coming soon ♥"))}`, "END:VEVENT");
+  for (const item of entries) lines.push("BEGIN:VEVENT", `UID:preksha-darshan-${item.date}-${item.number}@wedding.local`, `DTSTAMP:${stamp(now)}`, `DTSTART:${stamp(new Date(item.start))}`, `DTEND:${stamp(eventEnd(item.date, item.event))}`, `SUMMARY:${escapeText(translate(language, "{event} — Preksha & Darshan", { event: item.event.title }))}`, `LOCATION:${escapeText(location)}`, `DESCRIPTION:${escapeText([item.event.subtitle, item.event.description, item.event.dressCode && translate(language, "Dress code: {text}", { text: item.event.dressCode.text }), item.event.venueNote].filter(Boolean).join("\n") || translate(language, "More details coming soon ♥"))}`, "END:VEVENT");
   return [...lines, "END:VCALENDAR"].map(fold).join("\r\n") + "\r\n";
 }
 export function downloadCalendar(entries = allEvents, language: Language = "en") {
