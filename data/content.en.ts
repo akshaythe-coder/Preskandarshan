@@ -25,8 +25,8 @@ export const contentEn = {
         {
             "heading": "PROUD PARENTS AND HOST",
             "names": [
-                "Bharat Late Ratanchandji Bokadiya",
-                "Meena Bharat Bokadia"
+                "Bharat Late Ratanchandji Bokadia",
+                "Sau. Meena Bharat Bokadia"
             ],
             "paragraph": "",
             "memorial": false
@@ -46,7 +46,11 @@ export const contentEn = {
                 "Akshay Bharat Bokadia",
                 "Moksha Bharat Bokadia",
                 "Rishabh Nilesh Bokadia",
-                "Raina Nilesh Bokadia"
+                "Raina Nilesh Bokadia",
+                "Shubham Prakashji Fofalia",
+                "Pratik Prakashji Fofalia",
+                "Naman Bharatji Bhansali",
+                "Yash Bharatji Bhansali"
             ],
             "paragraph": "",
             "memorial": false

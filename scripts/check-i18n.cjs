@@ -66,7 +66,7 @@ assert.equal(contentEn.familyBlessings.groups[9].heading,"The Splendour of Mayra
 assert.equal(contentHi.familyBlessings.groups[9].heading,"मायरे की शान-ननिहाल का मान");
 
 assert.equal(contentEn.familyBlessings.groups[4].heading,"Forever Connected Hearts");
-assert.equal(contentEn.familyBlessings.groups[4].names.length,4);
+assert.equal(contentEn.familyBlessings.groups[4].names.length,8);
 assert.equal(contentHi.familyBlessings.groups[8].heading,"आदरणीय समधी प्रवर");
 
 assert.equal(contentEn.familyBlessings.groups[8].heading,"The Esteemed Samdhi Family");
