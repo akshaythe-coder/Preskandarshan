@@ -43,14 +43,14 @@ export const contentEn = {
         {
             "heading": "Forever Connected Hearts",
             "names": [
-                "Akshay Bharat Bokadia",
-                "Moksha Bharat Bokadia",
-                "Rishabh Nilesh Bokadia",
-                "Raina Nilesh Bokadia",
                 "Shubham Prakashji Fofalia",
                 "Pratik Prakashji Fofalia",
+                "Moksha Bharat Bokadia",
+                "Akshay Bharat Bokadia",
                 "Naman Bharatji Bhansali",
-                "Yash Bharatji Bhansali"
+                "Rishabh Nilesh Bokadia",
+                "Yash Bharatji Bhansali",
+                "Raina Nilesh Bokadia"
             ],
             "paragraph": "",
             "memorial": false
