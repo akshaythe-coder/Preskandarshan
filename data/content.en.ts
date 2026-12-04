@@ -78,7 +78,7 @@ export const contentEn = {
                 "Sau. Monika Vipulji Soneja",
                 "Sau. Minal Janakji Bagrecha",
                 "Sau. Simran Shubham Fofalia",
-                "Sau. Rinkal Pratik Fofalia"
+                "Sau. Rinkle Pratik Fofalia"
             ],
             "paragraph": "",
             "memorial": false
