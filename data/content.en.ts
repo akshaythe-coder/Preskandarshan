@@ -76,7 +76,9 @@ export const contentEn = {
                 "Sau. Dimple Nileshji Bafna",
                 "Sau. Priyanka Siddhantji Lunkad",
                 "Sau. Monika Vipulji Soneja",
-                "Sau. Minal Janakji Bagrecha"
+                "Sau. Minal Janakji Bagrecha",
+                "Sau. Simran Shubham Fofalia",
+                "Sau. Rinkal Pratik Fofalia"
             ],
             "paragraph": "",
             "memorial": false

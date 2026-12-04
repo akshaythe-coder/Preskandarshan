@@ -50,8 +50,8 @@ console.log('PASS: English/Hindi calendar titles, eight events, unchanged IST ti
 
 assert.equal(contentEn.familyBlessings.groups.length,10);
 assert.equal(contentHi.familyBlessings.groups.length,10);
-assert.equal(contentEn.familyBlessings.groups[6].names.length,13);
-assert.equal(contentHi.familyBlessings.groups[6].names.length,13);
+assert.equal(contentEn.familyBlessings.groups[6].names.length,15);
+assert.equal(contentHi.familyBlessings.groups[6].names.length,15);
 assert.equal(contentEn.familyBlessings.groups[7].names.length,6);
 assert.equal(contentHi.familyBlessings.groups[7].names.length,6);
 assert.equal(contentEn.familyBlessings.littleHearts.quotes.length,2);
