@@ -35,7 +35,7 @@ export const contentEn = {
             "heading": "WITH THE LOVE & BLESSINGS OF BELOVED UNCLE & AUNT",
             "names": [
                 "Nilesh Late Ratanchandji Bokadia",
-                "Leena Nilesh Bokadia"
+                "Sau. Leena Nilesh Bokadia"
             ],
             "paragraph": "",
             "memorial": false
@@ -43,8 +43,8 @@ export const contentEn = {
         {
             "heading": "Forever Connected Hearts",
             "names": [
-                "Shubham Prakashji Fofalia",
-                "Pratik Prakashji Fofalia",
+                "Shubham Prakashji Phophalia",
+                "Prathik Prakashji Phophalia",
                 "Moksha Bharat Bokadia",
                 "Akshay Bharat Bokadia",
                 "Naman Bharatji Bhansali",
@@ -69,7 +69,7 @@ export const contentEn = {
                 "Sau. Leeladevi Sohanlalji Tated",
                 "Shrimati Kamaladevi — Late Shantilalji Doshimutha",
                 "Sau. Latadevi Ranmalji Balad",
-                "Sau. Kantadevi Prakashji Fofalia",
+                "Sau. Kantadevi Prakashji Phophalia",
                 "Sau. Pinky Sachinji Shah",
                 "Sau. Preeti Bharatji Bhansali",
                 "Sau. Sarika Arvindji Dantewaria",
@@ -77,8 +77,8 @@ export const contentEn = {
                 "Sau. Priyanka Siddhantji Lunkad",
                 "Sau. Monika Vipulji Soneja",
                 "Sau. Minal Janakji Bagrecha",
-                "Sau. Simran Shubham Fofalia",
-                "Sau. Rinkle Pratik Fofalia"
+                "Sau. Simran Shubham Phophalia",
+                "Sau. Rinkle Prathik Phophalia"
             ],
             "paragraph": "",
             "memorial": false
